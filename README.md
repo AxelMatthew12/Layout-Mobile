@@ -1,16 +1,32 @@
 # layout_flutter
 
-A new Flutter project.
+**Axelo Matthew Terang Barus** 
 
-## Getting Started
+**SIB 3C**
 
-This project is a starting point for a Flutter application.
+**07**
 
-A few resources to get you started if this is your first Flutter project:
+Dokumentasi akhir : 
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+![image Widget](./assets/dokumentasi1.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## TAHAPAN PRAKTIKUM
+
+Menyiapkan gambar yang akan di gunakan 
+
+![image Widget](./assets/dokumentasi2.png)
+
+Melakukan input code sesuai yang dari jobsheet
+
+![image Widget](./assets/dokumentasi3.png)
+Soal 2
+![image Widget](./assets/dokumentasi4.png)
+Widget text section
+![image Widget](./assets/dokumentasi5.png)
+Untuk bagian button column widget
+![image Widget](./assets/dokumentasi6.png)
+
+![image Widget](./assets/dokumentasi7.png)
+
+
+
